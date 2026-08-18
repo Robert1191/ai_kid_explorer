@@ -13,7 +13,7 @@ class HomePage extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.only(left: 16, top: 20),
         child: Text(
-          'Hi, Edward!',
+          'Good evening, Edward!',
           style: Theme.of(context).textTheme.headlineMedium?.copyWith(
             color: AppColours.textColor,
             fontWeight: FontWeight.bold,

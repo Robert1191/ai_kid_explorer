@@ -30,6 +30,22 @@
             "flutterMode": "debug"
         },
         {
+            "name": "iOS-physical-Huy Chang the great",
+            "type": "dart",
+            "request": "launch",
+            "program": "lib/main.dart",
+            "deviceId": "00008110-001C70D42E52801E",
+            "flutterMode": "debug"
+        },
+        {
+            "name": "iOS-Simulator-iPhone_16e",
+            "type": "dart",
+            "request": "launch",
+            "program": "lib/main.dart",
+            "deviceId": "F9BC6E62-BDD6-4771-A61B-1E97A1B64D5E",
+            "flutterMode": "debug"
+        },
+        {
             "type": "chrome",
             "request": "launch",
             "name": "Chrome",

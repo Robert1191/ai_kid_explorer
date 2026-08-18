@@ -60,20 +60,20 @@ class SharedBackground extends StatelessWidget {
                 child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 12),
                   child: Row(
-                    mainAxisSize: MainAxisSize.min,
+                    mainAxisSize: MainAxisSize.max,
                     crossAxisAlignment: CrossAxisAlignment.end,
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
                       Image.asset(
                         'assets/images/characters/explorer_boy.png',
-                        height: size.height * 0.26,
+                        height: size.height * 0.22,
                         fit: BoxFit.contain,
                         alignment: Alignment.center,
                       ),
-                      const SizedBox(width: 12),
+                      
                       Image.asset(
                         'assets/images/characters/ai_robot.png',
-                        height: size.height * 0.26,
+                        height: size.height * 0.22,
                         fit: BoxFit.contain,
                         alignment: Alignment.center,
                       ),
